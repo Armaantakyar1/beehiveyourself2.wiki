@@ -15,7 +15,11 @@
  - Game Progression
  - Puzzle Structure
 
-3. Goal of the game
+3. Mechanics:
+ - Rules
+ - Objects
+ - Actions
+ - Character movement
 
 4. Levels:
  - Introduction level
