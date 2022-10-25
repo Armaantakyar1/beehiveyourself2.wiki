@@ -33,6 +33,7 @@
  - Friendly AI
 
 6. Interface:
+
 a. Visual System-
  - HUD
  - Menus
