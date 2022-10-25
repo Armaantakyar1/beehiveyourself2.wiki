@@ -26,21 +26,19 @@
  - Local farm
  - Town Farm
 
-5. Mechanics:
-
-6. Characters:
+5. Characters:
  - Appearance
  - Abilities
  - Enemy AI
  - Friendly AI
 
-7. Interface:
-   Visual System-
+6. Interface:
+a. Visual System-
  - HUD
  - Menus
  - Camera
  
-   Control system-
+b. Control system-
  - Audio and Sound effects
  - Game art / Art style
 
