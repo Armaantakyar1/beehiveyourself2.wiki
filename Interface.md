@@ -1,10 +1,10 @@
-# Visual:
-## HUD
-## Menus
-## Camera
+## Visual:
+- HUD
+- Menus
+- Camera
 
-# Control System:
+## Audio, music & Sound effects:
 
-# Audio, music & Sound effects:
+## Control System / Controls:
 
-# Game Art - Intended style:
+## Game Art - Intended style:
