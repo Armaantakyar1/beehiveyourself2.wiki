@@ -1,4 +1,4 @@
-# Bee the Collector
+# Beehive Yourself
 
 ## Table of Contents:-
 1. Overview:
