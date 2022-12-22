@@ -43,4 +43,4 @@ b. Control system-
  - Audio and Sound effects
  - Game art / Art style
 
-
+7. References
