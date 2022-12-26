@@ -1,1 +1,4 @@
-Game references
+- NL, K. (2010). City Kit (suburban) game assets. City Kit game assets. Retrieved December 23, 2022, from https://kenney.nl/assets/city-kit-suburban _
+- NL, K. (2010). Survival Kit. Survival Kit game assets. Retrieved December 23, 2022, from https://kenney.nl/assets/survival-kit _
+- NL, K. (2015). Nature Kit. Nature Kit game asset. Retrieved December 23, 2022, from https://kenney.nl/assets/nature-kit _
+- NL, K. (2022). Blocky characters. Blocky characters game asset. Retrieved December 23, 2022, from https://kenney.nl/assets/blocky-characters _
